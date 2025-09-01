@@ -1,0 +1,243 @@
+@media only screen and (max-width: 600px) {
+    .nav-sec {
+        background-color: black;
+        padding: 0px;
+      /* display:none */
+    }
+    .navbar-toggler {
+        background-color: #daa62b !important;
+        margin-left: 180px !important;
+        height:100% !important
+    }
+    .navbar-toggler-icon{
+        background-image: url(../imgs/hamburger.png);
+        
+    }
+    .banner-head,.banner-head2 {
+        font-size: 22px;
+    }
+    .overlay-text h5 {
+        font-size: 25px;
+    }
+    video{
+        height: 400px;
+        object-fit: cover;
+    }
+    .overlay {
+        height: 98%;
+    }
+    .search_input{
+        width: 90%  !important;
+    }
+    .search_btn{
+        width: 70%  !important;
+    }
+    .obj_center{
+        display: flex;
+        justify-content: center;
+        margin:10px 0px
+    }
+    .abt-sec {
+        padding: 30px 0px;
+    }
+    .abt_big_img{
+        height: 350px;
+    }
+    .home-box img {
+        width: 220px;
+        height: 200px;
+        bottom: -210px;
+        left: 150px;
+    }
+    .who-head {
+    margin-top: 20px;
+    }
+    .abt-sec h4{
+        font-size: 19px;
+    }
+    .abt-sec p{
+        font-size: 13px;
+    }
+    .prop-sec {
+        padding: 30px 0px;
+    }
+    .prop_head_row{
+        margin-bottom:15px
+    }
+    .among-content-box {
+        padding: 20px;
+    }
+    .tour-box1, .tour-box2, .tour-box3 {
+        padding: 20px;
+        margin:0px
+    }
+    .blog-sec {
+        padding: 30px 0px;
+    }
+    .dev_sec h2{
+    font-size: 22px;
+    }
+    .footer-sec {
+        height: 800px;
+    }
+    .overlay-text{
+        width:93%
+    }
+    .footer-sec {
+        padding: 30px 0px;
+    }
+    .social_list {
+        margin-bottom: 40px;
+    }
+    .bread_img {
+        height: 300px;
+    }
+    .abt_secc {
+        padding: 30px 0px;
+    }
+    .abt_img_outer img {
+        height: 300px;
+        object-fit: cover;
+    }
+    .abt_secc h4{
+        font-size: 19px;
+    }
+    .abt_secc p{
+        font-size: 13px;
+    }
+    .msv{
+        margin:10px 0px;
+    }
+    .testimonials_sec {
+        padding: 30px 0px;
+    }
+    .address_sec {
+        padding: 30px 0px;
+    }
+    .con_boxx {
+        padding: 15px;
+        margin: 10px 0px;
+    }
+    .icon_bg {
+        height: 75px;
+        width: 75px;
+    }
+    .icon_bg img {
+        height: 45px;
+    }
+    .contact_form_add {
+        padding: 30px 0px;
+    }
+    .golden_head {
+        font-size: 20px;
+    }
+    .detail_sec {
+        padding: 30px 0px;
+    }
+    .proj_main_img {
+        height: 200px;
+    }
+    .proj_outer {
+        height: 200px;
+    }
+    .proj_overview {
+        padding: 20px 0px;
+    }
+    .rrea {
+        font-size: 14px;
+    }
+    .proj_detail{
+        font-size: 14px;
+    }
+    tr td{
+        font-size:13px
+    }
+    .proj_price_list, .location_boox, .floor_plaan {
+        padding: 20px 0px;
+    }
+    .fp_boxx img{
+        height: 158px;
+    }
+    .aprt_name {
+        font-size: 14px;
+    }
+    .gl_boxx img{
+        height: 158px;
+    }
+    .info_mob{
+        display:block !important;
+    }
+    .info_desktop{
+        display:none !important;
+    }
+    .amen_boox {
+        display: flex;
+        flex-direction: column;
+    }
+    .amen_boox span{
+        display: flex;
+        justify-content: center;
+    }
+    .blog_detail_sec {
+        padding: 30px 0px;
+    }
+    .blog_detail_box {
+        padding: 1px 15px;
+    }
+    .blog_detail_box h1, .blog_detail_box h2, .blog_detail_box h3, .blog_detail_box h4, .blog_detail_box h5, .blog_detail_box h6 {
+        font-size: 19px;
+    }
+    .blog_detail_box p{
+        font-size: 14px;
+    }
+    .blog-box {
+        margin: 10px 0px;
+    }
+    .bread_name {
+        font-size: 30px;
+    }
+    .blog-sec h2{
+        margin-bottom:20px  !important
+    }
+    .hero-sec {
+        padding-top: 110px;
+    }
+    .icccon_row{
+        padding:0px 6px !important;
+    }
+    .icccon_row_mid{
+        padding: 0px !important;
+    }
+    .list_sec {
+        padding: 30px 0px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  }

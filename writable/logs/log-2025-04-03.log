@@ -1,0 +1,329 @@
+CRITICAL - 2025-04-03 04:38:02 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:49 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:50 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:50 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:50 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:50 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:51 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:51 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:38:51 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:39:31 --> ErrorException: include(C:\xampp\htdocs\code-real\app\Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\code-real\\app\\Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:07 --> ErrorException: include(Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:21 --> ErrorException: include(Views/admin/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(Views/admin/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:24 --> ErrorException: include(../header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(../header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:29 --> ErrorException: include(..//header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(..//header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:37 --> ErrorException: include(./header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(./header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:40 --> ErrorException: include(./header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(./header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:41 --> ErrorException: include(header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:42 --> ErrorException: include(header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:54 --> ErrorException: include(./include/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(./include/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:57 --> ErrorException: include(./include/header.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(./include/header.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-04-03 04:40:57 --> ErrorException: include(./include/header): Failed to open stream: No such file or directory
+[Method: GET, Route: admin/index]
+in APPPATH\Views\admin\index.php on line 1.
+ 1 APPPATH\Views\admin\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(./include/header): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php', 1)
+ 2 APPPATH\Views\admin\index.php(1): include()
+ 3 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\code-real\\app\\Views\\admin\\index.php')
+ 4 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('admin/index', [], true)
+ 6 APPPATH\Controllers\AdminController.php(9): view('admin/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-04-03 04:41:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:41:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:41:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:42:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-04-03 04:43:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

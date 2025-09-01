@@ -1,0 +1,128 @@
+.tox-tinymce{
+    padding: 0px !important;
+}   .remove-btn{
+    width: max-content;
+} 
+
+.review-container,.faq-container{
+margin:20px 0px
+
+   }
+.select-filed {
+    padding: 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+}
+.content-page {
+    margin-left: 260px;
+    overflow: hidden;
+    min-height: auto;
+    padding: 70px 12px 65px;
+}
+#review-container .col-md-1{
+    display: flex;
+    align-items: center;
+}
+#review-container .col-md-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#itinerary-container .col-md-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#package-container .col-md-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#gallery-container .col-md-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.col-md-2 button{
+    margin-top: 20px;
+}
+table.dataTable.nowrap td {
+    max-width: 250px;
+    overflow: hidden;
+}
+.img_div{
+    display: flex;
+    flex-direction: column;
+}
+.img_div img{
+    max-width:150px !important;
+}
+.add_field_boxx{
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding:40px 20px;
+    border-radius: 5px;
+}
+.bg_active_status{
+    color:#60d098;
+}
+.btn_row{
+    width: 310px !important;
+    min-width: 310px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.bg_off_status{
+    color:red;
+}
+/* Style the container */
+.toggle-container {
+    display: inline-block;
+    position: relative;
+    font-size: 14px;
+}
+
+/* Hide the default checkbox */
+.toggle-container input[type="checkbox"] {
+    opacity: 0;
+    position: absolute;
+    pointer-events: none;
+}
+
+/* Create the toggle slider */
+.toggle-slider {
+    width: 25px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 30px;
+    transition: 0.3s;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Create the circle inside the slider */
+.toggle-slider::before {
+    content: "";
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 10px;
+    height: 10px;
+    background-color: #727cf5;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+}
+
+/* Change the slider when the checkbox is checked */
+.toggle-container input[type="checkbox"]:checked + .toggle-slider {
+    background-color: #313a46;
+}
+
+/* Move the circle to the right when checked */
+.toggle-container input[type="checkbox"]:checked + .toggle-slider::before {
+    transform: translateX(15px);
+}
